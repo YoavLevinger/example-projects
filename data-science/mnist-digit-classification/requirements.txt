@@ -1,0 +1,6 @@
+# Runtime dependencies for the MNIST digit classification notebook
+torch
+torchvision
+numpy
+matplotlib
+jupyter

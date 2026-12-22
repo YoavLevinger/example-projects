@@ -226,3 +226,7 @@ __marimo__/
 data-science/cnn-examples/celeb-a/celeba/
 celeba/
 celeba.zip
+
+# Local MNIST download. The notebook fetches the dataset at runtime.
+data-science/mnist-digit-classification/MNIST/
+MNIST/
