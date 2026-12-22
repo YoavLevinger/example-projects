@@ -11,12 +11,14 @@ More folders will be added over time. When a new subject or example is added, gi
 | Folder | Description |
 | --- | --- |
 | [cnn-examples](data-science/cnn-examples/) | PyTorch CNN notebooks. Start with the [CNN examples README](data-science/cnn-examples/README.md). |
+| [auto-mpg-regression](data-science/auto-mpg-regression/) | Tabular regression of car MPG. Start with the [Auto MPG regression README](data-science/auto-mpg-regression/README.md). |
 
-Current CNN example:
+Current examples:
 
 | Example | Notebook | Task |
 | --- | --- | --- |
 | [celeb-a](data-science/cnn-examples/celeb-a/) | [CelebA_CNN.ipynb](data-science/cnn-examples/celeb-a/CelebA_CNN.ipynb) | Smile classification on CelebA |
+| [auto-mpg-regression](data-science/auto-mpg-regression/) | [Predicting_Fuel_Efficiency.ipynb](data-science/auto-mpg-regression/Predicting_Fuel_Efficiency.ipynb) | Predict car MPG from Auto MPG attributes |
 
 ## How this repo is organized
 
@@ -26,6 +28,7 @@ example-projects/
   data-science/
     cnn-examples/           # CNN notebooks and their README
       celeb-a/
+    auto-mpg-regression/    # Auto MPG regression notebook and README
 ```
 
 Each example folder keeps its own notebook, dependencies, and notes. Use that folder's README to install and run it.
